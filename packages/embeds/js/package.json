@@ -20,12 +20,12 @@
     "@fix-webm-duration/fix": "1.0.1",
     "@stripe/stripe-js": "1.54.1",
     "clsx": "2.1.1",
-    "dompurify": "3.0.6",
+    "dompurify": "3.2.4",
     "ky": "1.2.4",
     "marked": "9.0.3",
     "partysocket": "1.0.2",
     "solid-element": "1.9.0",
-    "solid-js": "1.9.2",
+    "solid-js": "1.9.4",
     "@typebot.io/blocks-bubbles": "workspace:*",
     "@typebot.io/blocks-inputs": "workspace:*",
     "@typebot.io/blocks-logic": "workspace:*",
@@ -44,7 +44,7 @@
     "esbuild-plugin-solid": "^0.6.0",
     "postcss": "8.5.1",
     "tailwindcss": "3.4.17",
-    "tsup": "8.3.0"
+    "tsup": "8.3.5"
   },
   "publishConfig": {
     "access": "public"

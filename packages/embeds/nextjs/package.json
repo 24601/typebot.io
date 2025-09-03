@@ -19,12 +19,12 @@
   "dependencies": {
     "@typebot.io/js": "workspace:*",
     "react": "18.2.0",
-    "next": "14.2.13"
+    "next": "14.2.32"
   },
   "devDependencies": {
     "@typebot.io/tsconfig": "workspace:*",
     "@types/react": "18.2.0",
-    "tsup": "8.3.0",
+    "tsup": "8.3.5",
     "@typebot.io/react": "workspace:*"
   },
   "peerDependencies": {
