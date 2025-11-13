@@ -53,7 +53,7 @@
     "postcss": "8.5.1",
     "prettier": "2.8.8",
     "tailwindcss": "3.4.17",
-    "tsup": "8.3.0"
+    "tsup": "8.3.5"
   },
   "peerDependencies": {
     "@typebot.io/prisma": "workspace:*",
