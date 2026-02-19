@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@chakra-ui/react": "2.8.2",
-    "next": "14.2.13",
+    "next": "15.5.10",
     "@typebot.io/theme": "workspace:*",
     "@typebot.io/lib": "workspace:*"
   }
